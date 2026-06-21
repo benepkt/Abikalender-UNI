@@ -4,4 +4,28 @@
    <FileRef
       location = "self:">
    </FileRef>
+   <FileRef
+      location = "group:SharedStore 2.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Hex.swift">
+   </FileRef>
+   <FileRef
+      location = "group:FocusActivityAttributes 2.swift">
+   </FileRef>
+   <FileRef
+      location = "group:EventActivityAttributes 2.swift">
+   </FileRef>
+   <FileRef
+      location = "group:NextLearningEventWidget 2.swift">
+   </FileRef>
+   <FileRef
+      location = "group:WeeklyLearningStatsWidget 2.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveActivityViews.swift">
+   </FileRef>
+   <FileRef
+      location = "group:AbikalenderWidgets.swift">
+   </FileRef>
 </Workspace>

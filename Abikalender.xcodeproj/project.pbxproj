@@ -6,8 +6,53 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0A1000010000000000000001 /* AbikalenderWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2000010000000000000001 /* AbikalenderWidgetsBundle.swift */; };
+		0A1000020000000000000002 /* LiveActivityViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2000020000000000000002 /* LiveActivityViews.swift */; };
+		0A1000060000000000000006 /* FocusActivityAttributes 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 066F9340A1EA9D60A0A62F17 /* FocusActivityAttributes 2.swift */; };
+		0A1000080000000000000008 /* AbikalenderWidgetsExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 299B82F9CFA2EED7841378F6 /* AbikalenderWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		230E35125F147B1DEE7C0439 /* FocusActivityAttributes 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 066F9340A1EA9D60A0A62F17 /* FocusActivityAttributes 2.swift */; };
+		E9958BEE4FB8D09E37947F5F /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4A24D8E8086578F6DE6152 /* SharedStore.swift */; };
+		F965806F93A5E80C9785DFD4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0BB8BE1AEC8C0D8E386F7175 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0A5000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 426738E92EF6AAED0040D639 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D7833909C30D705EB53DE5C5;
+			remoteInfo = AbikalenderWidgetsExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0A4000010000000000000001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0A1000080000000000000008 /* AbikalenderWidgetsExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		066F9340A1EA9D60A0A62F17 /* FocusActivityAttributes 2.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "FocusActivityAttributes 2.swift"; sourceTree = "<group>"; };
+		0A2000010000000000000001 /* AbikalenderWidgetsBundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AbikalenderWidgetsBundle.swift; sourceTree = "<group>"; };
+		0A2000020000000000000002 /* LiveActivityViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LiveActivityViews.swift; sourceTree = "<group>"; };
+		0A2000030000000000000003 /* NextLearningEventWidget 2.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "NextLearningEventWidget 2.swift"; sourceTree = "<group>"; };
+		0A2000040000000000000004 /* WeeklyLearningStatsWidget 2.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "WeeklyLearningStatsWidget 2.swift"; sourceTree = "<group>"; };
+		0A2000090000000000000009 /* WidgetModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WidgetModels.swift; sourceTree = "<group>"; };
+		0BB8BE1AEC8C0D8E386F7175 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		299B82F9CFA2EED7841378F6 /* AbikalenderWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AbikalenderWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		426738F12EF6AAED0040D639 /* Abikalender.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Abikalender.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		42F128D22FB690B200DBC827 /* AbikalenderWidgetsExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AbikalenderWidgetsExtension.entitlements; sourceTree = "<group>"; };
+		8F4A24D8E8086578F6DE6152 /* SharedStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		9DB562AD4E5BE1127DE0F65A /* EventActivityAttributes 2.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "EventActivityAttributes 2.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -26,14 +71,40 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		6F40504FB0EF9271FC38A503 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F965806F93A5E80C9785DFD4 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		28436D763B47DFB9969A2B2C /* AbikalenderWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				0A2000010000000000000001 /* AbikalenderWidgetsBundle.swift */,
+				0A2000020000000000000002 /* LiveActivityViews.swift */,
+				0A2000030000000000000003 /* NextLearningEventWidget 2.swift */,
+				0A2000040000000000000004 /* WeeklyLearningStatsWidget 2.swift */,
+				0A2000090000000000000009 /* WidgetModels.swift */,
+				8F4A24D8E8086578F6DE6152 /* SharedStore.swift */,
+				066F9340A1EA9D60A0A62F17 /* FocusActivityAttributes 2.swift */,
+				9DB562AD4E5BE1127DE0F65A /* EventActivityAttributes 2.swift */,
+			);
+			path = AbikalenderWidgets;
+			sourceTree = "<group>";
+		};
 		426738E82EF6AAED0040D639 = {
 			isa = PBXGroup;
 			children = (
+				42F128D22FB690B200DBC827 /* AbikalenderWidgetsExtension.entitlements */,
 				426738F32EF6AAED0040D639 /* Abikalender */,
 				426738F22EF6AAED0040D639 /* Products */,
+				A32FF4C775F0F856FD01C947 /* Frameworks */,
+				28436D763B47DFB9969A2B2C /* AbikalenderWidgets */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,8 +112,25 @@
 			isa = PBXGroup;
 			children = (
 				426738F12EF6AAED0040D639 /* Abikalender.app */,
+				299B82F9CFA2EED7841378F6 /* AbikalenderWidgetsExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A32FF4C775F0F856FD01C947 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C5A740FF8324A458FCE9B1A2 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C5A740FF8324A458FCE9B1A2 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				0BB8BE1AEC8C0D8E386F7175 /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,20 +143,37 @@
 				426738ED2EF6AAED0040D639 /* Sources */,
 				426738EE2EF6AAED0040D639 /* Frameworks */,
 				426738EF2EF6AAED0040D639 /* Resources */,
+				0A4000010000000000000001 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				0A6000010000000000000001 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				426738F32EF6AAED0040D639 /* Abikalender */,
 			);
 			name = Abikalender;
-			packageProductDependencies = (
-			);
 			productName = Abikalender;
 			productReference = 426738F12EF6AAED0040D639 /* Abikalender.app */;
 			productType = "com.apple.product-type.application";
+		};
+		D7833909C30D705EB53DE5C5 /* AbikalenderWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 79A3CCEEF696DB3C8C064747 /* Build configuration list for PBXNativeTarget "AbikalenderWidgetsExtension" */;
+			buildPhases = (
+				31AA9A45D1D73784407B72AD /* Sources */,
+				6F40504FB0EF9271FC38A503 /* Frameworks */,
+				087EE781941B1996306139F4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AbikalenderWidgetsExtension;
+			productName = AbikalenderWidgetsExtension;
+			productReference = 299B82F9CFA2EED7841378F6 /* AbikalenderWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -100,11 +205,19 @@
 			projectRoot = "";
 			targets = (
 				426738F02EF6AAED0040D639 /* Abikalender */,
+				D7833909C30D705EB53DE5C5 /* AbikalenderWidgetsExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		087EE781941B1996306139F4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		426738EF2EF6AAED0040D639 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,16 +228,77 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		31AA9A45D1D73784407B72AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A1000010000000000000001 /* AbikalenderWidgetsBundle.swift in Sources */,
+				0A1000020000000000000002 /* LiveActivityViews.swift in Sources */,
+				0A1000060000000000000006 /* FocusActivityAttributes 2.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		426738ED2EF6AAED0040D639 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E9958BEE4FB8D09E37947F5F /* SharedStore.swift in Sources */,
+				230E35125F147B1DEE7C0439 /* FocusActivityAttributes 2.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		0A6000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D7833909C30D705EB53DE5C5 /* AbikalenderWidgetsExtension */;
+			targetProxy = 0A5000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		3F7A51976308E57526C67AB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = AbikalenderWidgetsExtension.entitlements;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 99Q58AXFLW;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AbikalenderWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Abikalender Widgets";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2;
+				PRODUCT_BUNDLE_IDENTIFIER = ebdp.Abikalender.AbikalenderWidgetsExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		40EE8399815EC6642202092B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = AbikalenderWidgetsExtension.entitlements;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 99Q58AXFLW;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AbikalenderWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Abikalender Widgets";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2;
+				PRODUCT_BUNDLE_IDENTIFIER = ebdp.Abikalender.AbikalenderWidgetsExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		426738FA2EF6AAEF0040D639 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -251,22 +425,27 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Abikalender/Abikalender.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 99Q58AXFLW;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Abikalender/AppInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Abikalender;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = benepkt.Abikalender;
+				MARKETING_VERSION = 2;
+				PRODUCT_BUNDLE_IDENTIFIER = ebdp.Abikalender;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -283,22 +462,27 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Abikalender/Abikalender.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 99Q58AXFLW;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Abikalender/AppInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Abikalender;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = benepkt.Abikalender;
+				MARKETING_VERSION = 2;
+				PRODUCT_BUNDLE_IDENTIFIER = ebdp.Abikalender;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -327,6 +511,15 @@
 			buildConfigurations = (
 				426738FD2EF6AAEF0040D639 /* Debug */,
 				426738FE2EF6AAEF0040D639 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		79A3CCEEF696DB3C8C064747 /* Build configuration list for PBXNativeTarget "AbikalenderWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40EE8399815EC6642202092B /* Release */,
+				3F7A51976308E57526C67AB2 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
